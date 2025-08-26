@@ -1,0 +1,19 @@
+{
+  "name": "Busy Doge",
+  "symbol": "BUSYDOGE",
+  "description": "Just a meme.",
+  "image": "https://github.com/BUSYDOGE/BUSYDOGECOIN/blob/main/logo.png?raw=true",
+  "extensions": {
+    "twitter": "https://x.com/BUSYDOGECOIN",
+    "telegram": "https://t.me/BUSYDOGECOIN"
+  },
+  "properties": {
+    "files": [
+      {
+        "uri": "https://github.com/BUSYDOGE/BUSYDOGECOIN/blob/main/logo.png?raw=true",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
+}
